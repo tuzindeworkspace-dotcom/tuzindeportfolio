@@ -1,0 +1,68 @@
+body{
+    font-family: cursive;
+    margin: 0%;
+    background-color:peachpuff;
+}
+header{
+    background-color: burlywood;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+}
+nav ul{
+    list-style-type: none;
+}
+nav ul li{
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a{
+     text-decoration: none ;
+     color: aquamarine;
+     padding: 5px;
+     border-radius: 5px;
+
+}
+nav ul li a:hover{
+    color: cadetblue;
+    background-color: beige(155, 165, 42);
+}
+h1{
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+main{
+    width: 80%;
+    margin: 10px auto;
+
+}
+section{
+    border: 1px solid coral;
+    margin-bottom: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px brown;
+
+
+}
+h2{
+    color: maroon;
+}
+h3{
+    color: crimson;
+
+}
+.safari{
+    border: 1px solid pink;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 2px burlywood;
+}
+footer{
+    background-color: coral;
+    text-align: center;
+    padding: 10px;
+    color:cyan
+
+}

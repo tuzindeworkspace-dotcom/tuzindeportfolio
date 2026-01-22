@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student reg.</title>
+    <style>
+h2{
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: darkred;
+    text-align: center;
+}
+form{
+    background-color: darkgray;
+    text-align: center;
+    width: fit-content;
+    margin: 10px auto;
+}
+
+    </style>
+</head>
+
+
+
+
+
+<body>
+    <h2>student registration form</h2>
+    <form>
+        <fieldset>
+            <legend>personal information</legend>
+        <label for="fname">full name</label>
+        <input type="text" id="fname" required><br><br>
+        <label for="email">email address</label>
+        <input type="email" id="email"><br><br>
+        <label for="phone">phone number</label>
+        <input type="tel" id="phone"><br><br>
+        <label for="dob">date of birth</label>
+        <input type="date" id="dob"><br><br>
+        <label>Gender</label><br>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender"><br><br>
+        <label for="female">female</label>
+        <input type="radio" id="female" name="gender"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Academic information</legend>
+        
+        <select id="course">
+          <option value="fiullstack">Fullstack software developement</option>
+          <option value="cyber">cyber security</option>
+          <option value="Datascience">Datascience</option>
+          <option value="AI">Artificial Intelligence</option>
+
+
+        </select><br><br>
+        
+
+        <label for="file">upload file</label>
+        <input type="file" id="file" accept="image"><br><br>
+        <label for="terms">Accept terms and conditions</label>
+        <input type="checkbox" id="terms"><br><br>
+        </fieldset>
+<button type="submit"> send information</button>
+    </form>
+</body>
+</html>
